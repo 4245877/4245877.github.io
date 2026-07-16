@@ -1,0 +1,16 @@
+{
+  "name": "3D Друкарня",
+  "short_name": "3D Друкарня",
+  "description": "FDM 3D-друк у Києві на замовлення",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7efe6",
+  "theme_color": "#8e3f43",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
